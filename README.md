@@ -14,7 +14,7 @@ An API where admins create accounts, teachers record marks out of 20, and studen
 | --- | --- | --- |
 | [1](lessons/01-setup.md) | Set up and plan | Write the access rules before any code |
 | [2](lessons/02-passwords-and-tokens.md) | Passwords and tokens | bcrypt hashing, JWTs, safe error messages |
-| [3](lessons/03-roles-rbac.md) | Roles (RBAC) | 401 vs 403, and the IDOR bug most school systems have |
+| [3](lessons/03-roles-rbac.md) | Roles (RBAC) | 401 vs 403, and the IDOR bug many school systems have |
 | [4](lessons/04-input-and-rate-limits.md) | Bad input and brute force | Validation, SQL injection, rate limiting |
 | [5](lessons/05-tests-and-docker.md) | Tests and Docker | Testing the attacks, CI, a non-root container |
 
